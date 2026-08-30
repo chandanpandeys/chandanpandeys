@@ -27,6 +27,13 @@ Research and engineering around representing binary/structured payloads efficien
 
 `Python` · `tokenization` · `context engineering` · `MCP` · `benchmarks` · `native acceleration`
 
+### 🧪 [EpitopePred](https://vaxbioinfo.in)
+**Deployed computational vaccine-design and immunoinformatics platform.**
+
+Contributed to production deployment and web integration across Next.js, FastAPI, Celery, Redis, Python, and Docker, including asynchronous scientific workflows, reliability fixes, and integration of 15+ bioinformatics/AI utilities.
+
+`Next.js` · `FastAPI` · `Celery` · `Redis` · `Python` · `Docker`
+
 ### ♿ [DekhoSuno](https://github.com/chandanpandeys/DekhoSuno)
 **AI-assisted accessibility application for sensory impairments.**
 
@@ -60,6 +67,7 @@ I am gradually turning years of experiments and private work into public softwar
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/chandanpandeys/)
+- [Email](mailto:humanchandanpandey@gmail.com)
 
 ---
 
