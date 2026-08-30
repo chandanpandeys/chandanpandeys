@@ -60,7 +60,6 @@ I am gradually turning years of experiments and private work into public softwar
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/chandanpandeys/)
-- [Portfolio source / digital identity](https://github.com/chandanpandeys/digital-identity)
 
 ---
 
