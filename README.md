@@ -4,7 +4,7 @@ I build **AI systems, developer tools, and agentic workflows** — with a focus 
 
 My recent work sits around **LLM infrastructure, evaluation, context engineering, AI agents, automation, and applied AI products**.
 
-## Selected work
+## Work
 
 ### 🔬 [InferBench](https://github.com/chandanpandeys/inferbench)
 **Local-LLM benchmarking for real hardware.**
